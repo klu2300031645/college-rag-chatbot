@@ -1,0 +1,11 @@
+# Core
+pandas>=2.2
+numpy>=1.26
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+groq>=0.13
+python-dotenv>=1.0
+streamlit>=1.40
+
+# Testing
+pytest>=8.0

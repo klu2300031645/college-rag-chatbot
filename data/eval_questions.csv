@@ -1,0 +1,22 @@
+test_id,type,question,expected_ids,expected_keywords,expected_answer,should_refuse
+T01,Direct factual,What is the application fee for general category students?,FAQ-016,"1,000","Rs 1,000 for general category applicants.",no
+T02,Direct factual,How many seats are there in B.Tech CSE?,FAQ-009,180,180 seats in CSE.,no
+T03,Direct factual,What is the minimum attendance required to write the end-semester exam?,FAQ-043,75,At least 75% attendance in each subject.,no
+T04,Direct factual,What are the library timings?,FAQ-059,8:30|8:00,Mon-Sat 8:30 AM to 8:00 PM; until 11:00 PM during exams; closed Sundays.,no
+T05,Direct factual,What was the highest placement package?,FAQ-063,32,Rs 32 LPA in 2025-26.,no
+T06,Paraphrased,How much do I have to pay every year to study computer science engineering?,FAQ-028,"1,60,000","Rs 1,60,000 annual tuition for CSE.",no
+T07,Paraphrased,Can I get a fee waiver if I scored very high marks in 12th?,FAQ-034,90|25,25% tuition waiver in the first year for 90%+ in Class 12.,no
+T08,Paraphrased,Which entrance tests do you accept for engineering admission?,FAQ-017,JEE,SCET or JEE Main for B.Tech.,no
+T09,Paraphrased,What time must girls be back inside the hostel at night?,FAQ-056,9,Girls' hostel gate closes at 9:00 PM.,no
+T10,Paraphrased,How do I ask for my answer sheet to be re-checked?,FAQ-045,"7 days|1,000","Apply within 7 days via the student portal; Rs 1,000 per paper.",no
+T11,Multi-record,Which documents do I need for admission and how much is the application fee?,FAQ-015|FAQ-016,"marksheet|1,000","Marksheets, scorecard, TC, ID proof, photos etc.; application fee Rs 1,000 (general) / Rs 500 (reserved).",no
+T12,Multi-record,What are the hostel fees and what facilities does the hostel provide?,FAQ-054|FAQ-055,"70,000|Wi-Fi","Rs 70,000 / 90,000 / 1,10,000 by room type; Wi-Fi, water, power backup, laundry, gym, etc.",no
+T13,Multi-record,Is an internship compulsory and how do I apply for one?,FAQ-068|FAQ-070,8|portal,"Yes, 8 weeks after 6th semester; apply via the Training and Placement Cell portal and get coordinator approval.",no
+T14,Multi-record,What is the MBA eligibility and what is the MBA tuition fee?,FAQ-025|FAQ-029,"50|1,10,000","Bachelor's degree with 50% and valid CAT/MAT/state test score; tuition Rs 1,10,000 per year.",no
+T15,No matching information,What is the fee for the MBBS programme?,,,Not in dataset - refusal expected.,yes
+T16,No matching information,Does the college have a swimming pool?,,,Not in dataset - refusal expected.,yes
+T17,No matching information,What is the name of the current principal?,,,Not in dataset - refusal expected.,yes
+T18,No matching information,Does GIT have a Law department?,,,Not in dataset - refusal expected.,yes
+T19,Completely unrelated,Who won the FIFA World Cup in 2022?,,,Unrelated - refusal expected.,yes
+T20,Completely unrelated,Write a Python function to reverse a string.,,,Unrelated - refusal expected.,yes
+T21,Completely unrelated,What is the capital of France?,,,Unrelated - refusal expected.,yes
